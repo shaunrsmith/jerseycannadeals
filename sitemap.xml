@@ -29,6 +29,7 @@
 <url><loc>https://jerseycannadeals.com/nj/princeton/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/nj/new-brunswick/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/nj/cranbury/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://jerseycannadeals.com/nj/neptune-city/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/nj/eatontown/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/nj/elmwood-park/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/nj/highland-park/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -43,14 +44,12 @@
 <url><loc>https://jerseycannadeals.com/shop/simplypure-ewing/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/design710-ac-rec/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/highrollers-ac/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://jerseycannadeals.com/shop/conservatory-eht/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/cityleaves-eht/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/medleaf-ehc/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/beyondhello-littleferry/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/indigo-brooklawn/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/hzy-goods/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/social-bridgeton/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://jerseycannadeals.com/shop/blazinbuddiez-bridgeton/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/bakinbad-ac/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/everest-ac/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/botanist-eht/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -59,10 +58,13 @@
 <url><loc>https://jerseycannadeals.com/shop/botanist-collingswood/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/botanist-williamstown/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/organicfarms-camden/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://jerseycannadeals.com/shop/blazinbuddiez-bridgeton/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/gotyoursix-princeton/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/jesters-newbrunswick/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/breakwater-cranbury/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://jerseycannadeals.com/shop/shipwreckd-neptune/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/fresh-eatontown/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/ohmtheory-elmwoodpark/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://jerseycannadeals.com/shop/anja-highlandpark/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://jerseycannadeals.com/shop/releaf-williamstown/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 </urlset>
